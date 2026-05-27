@@ -100,6 +100,7 @@ public class UserServiceImpl implements UserService {
         }
         if (request.getMobileNo() == null) {
             request.setMobileNo(existingUser.getMobileNo());
+            
         }
         if (request.getPassword() == null) {
             request.setPassword(existingUser.getPassword());
