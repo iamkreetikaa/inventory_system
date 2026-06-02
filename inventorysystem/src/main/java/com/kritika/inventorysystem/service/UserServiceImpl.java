@@ -25,7 +25,6 @@ public class UserServiceImpl implements UserService {
         if (userRepository.existsByEmail(request.getEmail())) {
             throw new ResponseStatusException(HttpStatus.CONFLICT, "Email already exists");
         }
-
         User user = new User();
         applyUserRequest(user, request);
         return toResponse(userRepository.save(user));
