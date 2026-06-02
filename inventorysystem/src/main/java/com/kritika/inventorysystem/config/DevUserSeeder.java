@@ -1,5 +1,6 @@
 package com.kritika.inventorysystem.config;
 
+import com.kritika.inventorysystem.model.EntityStatus;
 import com.kritika.inventorysystem.model.User;
 import com.kritika.inventorysystem.model.UserStatus;
 import com.kritika.inventorysystem.repository.UserRepository;
